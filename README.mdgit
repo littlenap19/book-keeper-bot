@@ -1,0 +1,2 @@
+"# book-keeper-bot"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/littlenap19/book-keeper-bot.gitgit push -u origin main
+"# book-keeper-bot"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/littlenap19/book-keeper-bot.gitgit push -u origin main
